@@ -237,5 +237,13 @@
     "title": "Camera Service",
     "githubUrl": "https://github.com/webdriverio-community/wdio-camera-service",
     "npmUrl": "https://www.npmjs.com/package/wdio-camera-service"
+  },
+  {
+    "packageName": "wdio-iocd-service",
+    "title": "IOCD Service",
+    "githubUrl": "https://github.com/InteropIO/templates",
+    "npmUrl": "https://www.npmjs.com/package/@interopio/wdio-iocd-service",
+    "branch": "main",
+    "location": "workspaces-react/README.md"
   }
 ]
